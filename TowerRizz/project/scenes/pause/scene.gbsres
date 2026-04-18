@@ -1,0 +1,56 @@
+{
+  "_resourceType": "scene",
+  "id": "d45089b5-151e-4c12-ac99-b2cbd32a2b3c",
+  "_index": 3,
+  "name": "Pause",
+  "backgroundId": "2d8e7c00-37c6-4752-89c0-60a67fe7dfcd",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_6",
+  "x": 368,
+  "y": 544,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "0f02a439-b0c5-4714-8e71-a33679d37c64",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "5e341401-d4bf-4fb6-910a-36b21b53ea74"
+          }
+        ]
+      },
+      "id": "9c806b11-7a16-49e3-a00b-2a13940e905d"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

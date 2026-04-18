@@ -1,0 +1,56 @@
+{
+  "_resourceType": "scene",
+  "id": "0f02a439-b0c5-4714-8e71-a33679d37c64",
+  "_index": 5,
+  "name": "Final End Intro",
+  "backgroundId": "ad10a60d-74d5-47f4-858c-326023a5a33c",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_11",
+  "x": 992,
+  "y": 808,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "76568244-bd24-4162-a4a1-276552f4315f",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "7e732f1d-f270-467d-ac2c-9ac594abd3a4"
+          }
+        ]
+      },
+      "id": "d2d24751-5f20-4d16-9229-c3c44a7a4409"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

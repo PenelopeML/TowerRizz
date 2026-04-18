@@ -1,0 +1,83 @@
+{
+  "_resourceType": "scene",
+  "id": "a3974255-f283-4a11-aa13-32bbcb77eaad",
+  "_index": 2,
+  "name": "Story Intro",
+  "backgroundId": "dde5074a-bc1c-431c-87d6-df1836549439",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_3",
+  "x": 104,
+  "y": 552,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CAMERA_SHAKE",
+            "args": {
+              "time": 0.5,
+              "frames": 30,
+              "shakeDirection": "horizontal",
+              "magnitude": {
+                "type": "number",
+                "value": 5
+              }
+            },
+            "id": "edb573f9-86d4-40e4-8bbb-833691982911"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": {
+                "type": "number",
+                "value": 0.5
+              },
+              "frames": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "8b0524a1-fb0c-417c-b2b2-1ff70b4b34bf"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "fabd8e96-1609-46dd-8648-70bd3e796c77",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "4244fc42-3de1-4fec-a1b2-a35297f08979"
+          }
+        ]
+      },
+      "id": "f7f1c93d-ed5d-4135-b8b8-8c7567397938"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

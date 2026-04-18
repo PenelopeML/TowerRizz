@@ -1,0 +1,69 @@
+{
+  "_resourceType": "scene",
+  "id": "c47f2ee5-2e5c-4548-9985-f015d3756478",
+  "_index": 0,
+  "name": "Game Title",
+  "backgroundId": "1651afd2-854b-4264-9a78-1d38192e2606",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_1",
+  "x": 272,
+  "y": 128,
+  "script": [
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "tone",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0
+      },
+      "id": "18589393-2559-4bf7-a9cd-1c0f89b6609d"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "8872bdb4-3c36-414c-bdc7-dcea2da36f1b",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "3faf91b4-f3c5-4fd4-9c5a-da6b049d60bc"
+          }
+        ]
+      },
+      "id": "ba45ab56-4a4f-44d5-a97e-faf9de9e72b7"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}
